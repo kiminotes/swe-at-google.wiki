@@ -8,3 +8,5 @@
 
 [[CHAPTER 3 Knowledge Sharing]]
 
+[[CHAPTER 4 Engineering for Equity]]
+
