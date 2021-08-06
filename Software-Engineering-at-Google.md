@@ -4,4 +4,4 @@ CHAPTER 1
 
 CHAPTER 2
 
-CHAPTER 3
+[CHAPTER 3](https://github.com/kiminotes/swe-at-google/wiki/CHAPTER-3-Knowledge-Sharing)
